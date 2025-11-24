@@ -7,6 +7,7 @@ Notebook: fullyconnected.ipynb
 Este notebook implementa un flujo completo de Machine Learning con redes neuronales multicapa (MLP) para predecir cancelaciones y comportamiento de clientes en un dataset de reservas hoteleras. Incluye preprocesamiento, exploración, construcción de modelos, regularización y evaluación avanzada.
 
 📂 Contenidos del Notebook
+
 1️⃣ Carga y limpieza de datos
 
 - Importación del dataset de reservas.
